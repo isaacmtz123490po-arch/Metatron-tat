@@ -1,1 +1,96 @@
-x-shader
+<?xml version="1.0" encoding="UTF-8"?>
+<FreeFireConfig>
+    <Aimbot>
+        <Enabled>true</Enabled>
+        <Hitbox>90.0</Hitbox>
+        <FOV>240</FOV>
+        <Smooth>5</Smooth>
+        <Bone>2</Bone>
+        <Prediction>85.0</Prediction>
+        <VisibleCheck>true</VisibleCheck>
+        <AutoShoot>true</AutoShoot>
+        <Range>750</Range>
+        <Wallbang>true</Wallbang>
+        <SnapTime>3</SnapTime>
+        <Stickiness>85.0</Stickiness>
+        <MagneticField>700</MagneticField>
+        <HeadshotPriority>850</HeadshotPriority>
+        <VerticalBias>1</VerticalBias>
+        <HorizontalBias>-1</HorizontalBias>
+        <StickyZone>80.0</StickyZone>
+        <NoOvershoot>true</NoOvershoot>
+        <PixelPerfect>true</PixelPerfect>
+        <TargetTracking>smooth_magnetic</TargetTracking>
+        <AimAssistCurve>progressive</AimAssistCurve>
+        <DeadzoneRemover>75</DeadzoneRemover>
+    </Aimbot>
+    <NoRecoil>
+        <Enabled>true</Enabled>
+        <Vertical>-75</Vertical>
+        <Horizontal>5</Horizontal>
+        <Spread>0.5</Spread>
+        <ADSOnly>true</ADSOnly>
+        <Weapons>
+            <M4A1 vertical="-75" horizontal="5" />
+            <AK47 vertical="-80" horizontal="4" />
+            <Sniper vertical="-60" horizontal="2" />
+            <SMG vertical="-70" horizontal="6" />
+            <Pistol vertical="-55" horizontal="3" />
+        </Weapons>
+    </NoRecoil>
+    <Sensitivity>
+        <General>950</General>
+        <RedDot>920</RedDot>
+        <Scope2X>880</Scope2X>
+        <Scope4X>820</Scope4X>
+        <Sniper>700</Sniper>
+        <Gyroscope>900</Gyroscope>
+        <GyroADS>850</GyroADS>
+        <Drag>930</Drag>
+        <ADSMultiplier>950</ADSMultiplier>
+    </Sensitivity>
+    <Advanced>
+        <RecoilCompensation>85</RecoilCompensation>
+        <AimSmoothness>8</AimSmoothness>
+        <MaxTurnSpeed>8500</MaxTurnSpeed>
+        <PredictionBoost>80</PredictionBoost>
+        <BulletMagnetism>750</BulletMagnetism>
+        <SpreadReduction>85</SpreadReduction>
+        <VisibleCheck>true</VisibleCheck>
+        <WallCheck>true</WallCheck>
+        <AutoAimChest>false</AutoAimChest>
+        <AutoAimHead>true</AutoAimHead>
+        <LockOnHead>true</LockOnHead>
+        <TrackingSmooth>6.0</TrackingSmooth>
+        <TrailCorrection>true</TrailCorrection>
+    </Advanced>
+    <Performance>
+        <FPSLimit>120</FPSLimit>
+        <VSync>false</VSync>
+        <GPUAcceleration>true</GPUAcceleration>
+        <TouchSamplingRate>1000</TouchSamplingRate>
+        <InputLagReducer>85</InputLagReducer>
+        <MaxEventsPerSec>1000</MaxEventsPerSec>
+    </Performance>
+    <Triggerbot>
+        <Enabled>true</Enabled>
+        <Delay>15</Delay>
+        <Key>MOUSE4</Key>
+        <Target>HEAD</Target>
+    </Triggerbot>
+    <Visuals>
+        <Glow>1</Glow>
+        <Chams>0</Chams>
+        <ESPDistance>150</ESPDistance>
+        <Crosshair>true</Crosshair>
+        <HitMarker>true</HitMarker>
+    </Visuals>
+    <Misc>
+        <Bunnyhop>false</Bunnyhop>
+        <FastSwitch>true</FastSwitch>
+        <InstantADS>true</InstantADS>
+        <AutoPickup>true</AutoPickup>
+        <AutoOpenDoor>false</AutoOpenDoor>
+    </Misc>
+</FreeFireConfig>
+
