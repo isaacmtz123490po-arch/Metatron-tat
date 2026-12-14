@@ -1,14 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<FreeFireConfig>
-MouseThread* globalMouseThread = nullptr;
-Config config;
+from zxtouch.client import zxtouch
 
-
-GhubMouse* gHub = nullptr;
-RzctlMouse* razerControl = nullptr;
-Arduino* arduinoSerial = nullptr;
-RP2350* rp2350Serial = nullptr;
-KmboxNetConnection* kmboxNetSerial = nullptr;
-KmboxAConnection* kmboxASerial = nullptr;
-MakcuConnection* makcuSerial = nullptr;
-std::unique_ptr<IMouseInput> activeMouseInputOwner;
+device = zxtouch("127.0.0.1")
+device.show_alert_box("ZXTouch Demo", "This is an AlertBox and will disappear in 3 seconds", 3)
+device.disconnect()
